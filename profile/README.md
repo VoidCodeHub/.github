@@ -1,98 +1,68 @@
 <div align="center">
 
 <p align="center">
-  <img src="smoke-hero.jpg" alt="SMOKE OS Official Artwork" width="480" style="border-radius: 24px;" />
+  <img src="logo.png" alt="VoidCodeHub Official Logo" width="280" style="border-radius: 24px;" />
 </p>
 
-# 🌫️ SMOKE OS
-**Less clutter. More control. Pure Linux.**
+# VoidCodeHub
+**Open-source software hub for everyday tools, Android apps, Windows utilities, and Linux CLI projects.**
 
-[![Website](https://img.shields.io/badge/Website-smoke--os.github.io-00FFA3?style=for-the-badge&logo=googlechrome&logoColor=black)](https://smoke-os.github.io)
-[![Live ISO](https://img.shields.io/badge/Download_ISO-v0.1BETA-10B981?style=for-the-badge&logo=arch-linux&logoColor=white)](https://github.com/SMOKE-OS/smoke-iso/releases)
-[![Arch Linux](https://img.shields.io/badge/Base-Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white)](https://archlinux.org/)
-[![Hyprland](https://img.shields.io/badge/Compositor-Hyprland-00AAFF?style=for-the-badge&logo=wayland&logoColor=white)](https://hyprland.org/)
-[![License](https://img.shields.io/badge/License-GPLv3%20%2F%20MIT-blue?style=for-the-badge)](https://github.com/SMOKE-OS)
+[![Website](https://img.shields.io/badge/Website-voidcodehub.github.io-00B4D8?style=for-the-badge&logo=googlechrome&logoColor=white)](https://voidcodehub.github.io)
+[![GitHub](https://img.shields.io/badge/GitHub-VoidCodeHub-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VoidCodeHub)
+[![Focus](https://img.shields.io/badge/Focus-Tools_%7C_Android_%7C_Windows_%7C_Linux_CLI-0EA5E9?style=for-the-badge)](https://github.com/VoidCodeHub)
+[![License](https://img.shields.io/badge/License-GPLv3_%2F_MIT-blue?style=for-the-badge)](https://github.com/VoidCodeHub)
 
 <p align="center">
-  <a href="https://smoke-os.github.io"><b>🌐 Official Website</b></a> &nbsp;&bull;&nbsp;
-  <a href="https://github.com/SMOKE-OS/smoke-iso/releases"><b>💿 Download Live ISO</b></a> &nbsp;&bull;&nbsp;
-  <a href="https://github.com/SMOKE-OS/smoke-configs"><b>⚙️ Desktop Dotfiles</b></a> &nbsp;&bull;&nbsp;
-  <a href="https://smoke-os.github.io/#quickstart"><b>🚀 Quickstart Guide</b></a>
+  <a href="https://voidcodehub.github.io"><b>🌐 Official Website</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/orgs/VoidCodeHub/repositories"><b>📦 Repositories</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/VoidCodeHub/smoke-iso/releases"><b>💿 SMOKE OS Releases</b></a> &nbsp;&bull;&nbsp;
+  <a href="https://github.com/VoidCodeHub/smoke-configs"><b>⚙️ SMOKE Configs</b></a>
 </p>
 
 ---
 
 </div>
 
-## 🌫️ About SMOKE OS
+## ⚡ About VoidCodeHub
 
-**SMOKE OS** is an independent, minimal Linux distribution crafted on top of **Arch Linux** and tailored around the **Hyprland** dynamic tiling Wayland compositor and **Quickshell**.
+**VoidCodeHub** is an open-source software collective dedicated to building practical, lightweight, and privacy-respecting tools across platforms:
 
-Our mission is to deliver a sleek, coherent, and ultra-responsive desktop experience out of the box—eliminating background bloat while preserving user freedom, granular extensibility, and peak performance.
-
-> *"Find clarity in the chaos."*
+- 🛠️ **Everyday Tools** — Clean utilities designed to simplify daily workflows without bloat or telemetry.
+- 📱 **Android Apps** — Native, fast, and focused mobile utilities built with user privacy in mind.
+- 🪟 **Windows Utilities** — Lightweight desktop helpers and system tools for Windows power users.
+- 🐧 **Linux & CLI Projects** — Terminal tools, dotfiles, and Linux distributions like **SMOKE OS** (Arch Linux + Hyprland).
 
 ---
 
 ## 📦 Project Ecosystem
 
-| Repository | Purpose | Key Components |
+| Repository | Purpose | Stack / Focus |
 | :--- | :--- | :--- |
-| 💿 [**smoke-iso**](https://github.com/SMOKE-OS/smoke-iso) | Official `archiso` build recipes and automated GitHub Actions CI/CD release pipeline | Archiso, systemd-boot, Plymouth |
-| ⚙️ [**smoke-configs**](https://github.com/SMOKE-OS/smoke-configs) | Single source of truth for desktop dotfiles, themes, and interactive setup installer | Hyprland, Quickshell, Kitty |
-| 🌐 [**SMOKE-OS.github.io**](https://github.com/SMOKE-OS/SMOKE-OS.github.io) | Official landing website, live release tracker, and interactive keybinding cheat sheet | Static Web Portal, Releases API |
-| 📁 [**SMOKE-OS/.github**](https://github.com/SMOKE-OS/.github) | Organization profile, community health files, and default repository templates | Profile README, Health Specs |
-
----
-
-## ⚡ Instant Test Drive (QEMU)
-
-Test SMOKE OS safely in a virtual machine with full Wayland hardware acceleration without altering disk partitions:
-
-```bash
-# Launch the live ISO with KVM and Wayland GPU acceleration
-qemu-system-x86_64 -enable-kvm -m 4G -smp 2 -cdrom Smoke_os_*.iso -vga virtio -display sdl,gl=on
-```
-
-Or flash directly to a live USB drive:
-
-```bash
-sudo dd bs=4M if=Smoke_os_*.iso of=/dev/sdX status=progress oflag=sync
-```
-
----
-
-## 🛠️ System Architecture
-
-- **Base System**: [Arch Linux](https://archlinux.org/) (Rolling-release, package management via `pacman` + AUR)
-- **Wayland Compositor**: [Hyprland](https://hyprland.org/) (Fluid dynamic tiling with dual-pass glassmorphism)
-- **Desktop Shell**: [Quickshell](https://git.outfoxxed.me/quickshell/quickshell) (Lightweight QML/QtQuick panel and app launcher)
-- **Default Terminal**: Kitty with unified Catppuccin Mocha / Smoke Dark color palette
-- **Bootloader**: `systemd-boot` (Fast UEFI bootloader) with Plymouth graphical splash
-- **Memory Footprint**: ~340 MiB idle RAM usage
-- **Privacy Guarantee**: Zero telemetry, no background tracking daemons, 100% reproducible open-source builds
+| 🌐 [**VoidCodeHub.github.io**](https://github.com/VoidCodeHub/VoidCodeHub.github.io) | Official VoidCodeHub organization portal, project showcase, and release hub | Static Web, GitHub API |
+| 💿 [**smoke-iso**](https://github.com/VoidCodeHub/smoke-iso) | Official `archiso` build recipes and automated CI/CD pipeline for SMOKE OS live media | Archiso, Hyprland, Quickshell |
+| ⚙️ [**smoke-configs**](https://github.com/VoidCodeHub/smoke-configs) | Desktop dotfiles, themes, and interactive backup/install script for SMOKE OS | Hyprland, Quickshell, Kitty |
+| 📁 [**VoidCodeHub/.github**](https://github.com/VoidCodeHub/.github) | Organization profile, community health files, and repository templates | Profile README, Templates |
 
 ---
 
 ## 🤝 Contributing
 
-We welcome community feedback, feature discussions, and contributions!
+Contributions, bug reports, and feature ideas are always welcome across all VoidCodeHub repositories!
 
-- 🐛 **Bug Reports**: Open an issue on the relevant repository with full system specifications.
-- 💡 **Feature Requests**: Propose ideas for widgets, keybindings, or build profiles.
-- 🛠️ **Code Contributions**: Submit PRs adhering to our minimalism and bloat-free principles.
+- 🐛 **Bug Reports**: Open an issue on the relevant repository with reproduction steps and environment details.
+- 💡 **Feature Requests**: Suggest improvements, new utilities, or platform enhancements.
+- 🛠️ **Pull Requests**: Keep changes focused, clean, and consistent with each repository's coding standards.
 
 ---
 
-## ⚖️ Legal & Licensing
+## ⚖️ Licensing
 
-SMOKE OS is an independent community project and is **not officially affiliated with, endorsed by, or sponsored by** Arch Linux or Hyprland.
-Original SMOKE OS scripts, configurations, and brand artwork are distributed under open-source licenses (GPLv3 / MIT).
+VoidCodeHub projects are published under open-source licenses (such as **GPLv3** and **MIT** — see individual repositories for exact license terms).
 
 ---
 
 <div align="center">
 
-**SMOKE OS** &nbsp;|&nbsp; [smoke-os.github.io](https://smoke-os.github.io) &nbsp;|&nbsp; *Find clarity in the chaos.*
+**VoidCodeHub** &nbsp;|&nbsp; [voidcodehub.github.io](https://voidcodehub.github.io) &nbsp;|&nbsp; *Open-source software for everyday workflows.*
 
 </div>
